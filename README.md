@@ -48,6 +48,7 @@ This project uses the **Netflix Prize dataset**, including:
 
 - `movie_titles.csv` — movie ID, release year, and movie title.
 - `combined_data_1.txt` — user ratings grouped by movie ID.
+- https://www.kaggle.com/datasets/netflix-inc/netflix-prize-data?resource=download&select=movie_titles.csv
 
 The ratings file uses a movie-oriented format: a line ending in `:` identifies a movie ID, and the following lines contain user IDs and ratings for that movie. The data-loading process associates each rating with its corresponding movie.
 
